@@ -1,0 +1,13 @@
+{
+  "name": "rendafacil",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mercadopago": "^1.5.15",
+    "lowdb": "^6.0.1",
+    "uuid": "^9.0.0"
+  }
+}
