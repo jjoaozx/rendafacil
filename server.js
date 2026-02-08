@@ -23,9 +23,19 @@ mercadopago.configure({
    BANCO SIMPLES
 ====================== */
 
-const db = new Low(new JSONFile("db.json"));
+const adapter = new JSONFile("db.json");
+
+const defaultData = {
+  users: []
+};
+
+const db = new Low(adapter, defaultData);
+
 await db.read();
-db.data ||= { users: [] };
+
+db.data ||= defaultData;
+
+await db.write();
 
 /* ======================
    PÁGINA ÚNICA (HTML)
